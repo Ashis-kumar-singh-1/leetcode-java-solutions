@@ -12,7 +12,7 @@ class Solution {
         }
         ans.add(nums[i]);
         getAllSubsets(nums,ans,i+1,result);
-        ans.remove(ans.size() - 1);
+        ans.remove(ans.size()-1);
         getAllSubsets(nums,ans,i+1,result);
     }
 }
